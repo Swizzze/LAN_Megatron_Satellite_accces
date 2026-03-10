@@ -1,0 +1,18 @@
+{
+  "name": "megatron-chat",
+  "version": "1.0.0",
+  "description": "Megatron Mobile — Live Chat WebSocket Server",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": ["websocket", "chat", "megatron"],
+  "license": "MIT"
+}
